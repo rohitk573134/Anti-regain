@@ -1,0 +1,6 @@
+{
+  "name": "Regain",
+  "description": "Mindful screen time control, focus timer, app blocker, and Reels/Shorts blocker — local-only with no login or subscription.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

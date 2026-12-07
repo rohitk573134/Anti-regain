@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Regain</string>
+    <string name="accessibility_service_description">Allows Regain to detect when blocked apps, daily-limited apps, YouTube Shorts, Instagram Reels, or non-study YouTube feeds are opened so it can show a mindful pause or block screen.</string>
+</resources>
